@@ -1,4 +1,4 @@
-# StyleSense - AI Outfit Recommender
+# StyleSense: Real-Time AI-Based Fashion Recommendation System Using MobileNet
 
 Welcome to **StyleSense**, an AI-powered Flutter application designed to be your personal virtual stylist! StyleSense helps you discover your body shape, recommends tailored outfits and necklines, tests your fashion knowledge, and classifies your outfits using a built-in Machine Learning model.
 
